@@ -2,7 +2,6 @@ module KeyPadInterface
 
 (
 	input logic clock,
-	input logic load,
 	input logic reset,
 	input logic [3:0] row,
 	output logic [6:0] seg_sig,
@@ -32,7 +31,7 @@ muxSevenSeg muxSevenSeg_inst
 	.HEX1(keypad_out [7:4]) ,	// input [3:0] HEX1_sig
 	.HEX2(keypad_out [11:8]) ,	// input [3:0] HEX2_sig
 	.HEX3(keypad_out [15:12]) ,	// input [3:0] HEX3_sig
-	.load(load) ,	// input  load_sig
+	.load(~trig_sig) ,	// input  load_sig
 	.reset(reset) ,	// input  reset_sig
 	.seg(seg_sig) ,	// output [6:0] seg_sig
 	.cat(cat_sig) 	// output [3:0] cat_sig

@@ -73,7 +73,6 @@ set_global_assignment -name SYSTEMVERILOG_FILE "../System Verilog/keypad_decoder
 set_global_assignment -name SYSTEMVERILOG_FILE "../System Verilog/keypad_base.sv"
 set_global_assignment -name SYSTEMVERILOG_FILE "../System Verilog/clock_div.sv"
 set_global_assignment -name SYSTEMVERILOG_FILE KeyPadInterface.sv
-set_location_assignment PIN_B8 -to load
 set_location_assignment PIN_A7 -to reset
 set_location_assignment PIN_V9 -to cat_sig[0]
 set_location_assignment PIN_W9 -to cat_sig[1]

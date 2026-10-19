@@ -4,12 +4,14 @@ module Crawler
 	input logic OnOff,
 	input logic load,
 	input logic reset,
+	input logic [BLOCKS * WIDTH - 1:0]data_in,
+	//output logic [BLOCKS * WIDTH - 1:0]data_out,
 	output logic [3:0] cat,
 	output logic [6:0] seg
 );
 
 parameter BLOCKS = 16, WIDTH = 4;
-parameter [BLOCKS * WIDTH - 1:0]data_in = 64'h123456789ABCDEF0;
+//parameter [BLOCKS * WIDTH - 1:0]data_in = 64'h123456789ABCDEF0;
 logic fiftyMHz, crawl_rate;
 logic [BLOCKS * WIDTH - 1:0]data_out;
 
